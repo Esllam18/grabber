@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "947619101609",
+    "project_id": "grabber-1c1b3",
+    "storage_bucket": "grabber-1c1b3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:947619101609:android:5f56b99e60a24bde0a22b8",
+        "android_client_info": {
+          "package_name": "com.example.grabber"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCyavAdnpO7Y7bVN-SvGvjxhK4LJrf4jhU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
